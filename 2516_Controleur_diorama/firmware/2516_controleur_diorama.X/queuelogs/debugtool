@@ -1,0 +1,1001 @@
+12258 1781095079399 XXXX 1781095079399, Thread 12258: XXXX 1781095079399, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095079498 XXXX 1781095079498, Thread 12258: XXXX 1781095079498, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095079499 XXXX 1781095079499, Thread 12258: XXXX 1781095079499, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095079600 XXXX 1781095079600, Thread 12258: XXXX 1781095079600, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095079601 XXXX 1781095079601, Thread 12258: XXXX 1781095079601, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095079700 XXXX 1781095079700, Thread 12258: XXXX 1781095079700, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095079702 XXXX 1781095079702, Thread 12258: XXXX 1781095079702, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095079801 XXXX 1781095079801, Thread 12258: XXXX 1781095079801, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095079802 XXXX 1781095079802, Thread 12258: XXXX 1781095079802, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095079902 XXXX 1781095079902, Thread 12258: XXXX 1781095079902, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095079903 XXXX 1781095079903, Thread 12258: XXXX 1781095079903, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095080002 XXXX 1781095080002, Thread 12258: XXXX 1781095080002, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095080003 XXXX 1781095080003, Thread 12258: XXXX 1781095080003, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095080103 XXXX 1781095080103, Thread 12258: XXXX 1781095080103, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095080104 XXXX 1781095080104, Thread 12258: XXXX 1781095080104, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095080204 XXXX 1781095080204, Thread 12258: XXXX 1781095080204, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095080205 XXXX 1781095080205, Thread 12258: XXXX 1781095080205, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095080304 XXXX 1781095080304, Thread 12258: XXXX 1781095080304, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095080305 XXXX 1781095080305, Thread 12258: XXXX 1781095080305, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095080405 XXXX 1781095080405, Thread 12258: XXXX 1781095080405, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095080406 XXXX 1781095080406, Thread 12258: XXXX 1781095080406, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095080506 XXXX 1781095080506, Thread 12258: XXXX 1781095080506, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095080507 XXXX 1781095080507, Thread 12258: XXXX 1781095080507, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095080606 XXXX 1781095080606, Thread 12258: XXXX 1781095080606, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095080607 XXXX 1781095080607, Thread 12258: XXXX 1781095080607, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095080707 XXXX 1781095080707, Thread 12258: XXXX 1781095080707, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095080708 XXXX 1781095080708, Thread 12258: XXXX 1781095080708, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095080808 XXXX 1781095080808, Thread 12258: XXXX 1781095080808, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095080810 XXXX 1781095080810, Thread 12258: XXXX 1781095080810, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095080908 XXXX 1781095080908, Thread 12258: XXXX 1781095080908, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095080910 XXXX 1781095080910, Thread 12258: XXXX 1781095080910, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095081009 XXXX 1781095081009, Thread 12258: XXXX 1781095081009, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095081010 XXXX 1781095081010, Thread 12258: XXXX 1781095081010, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095081110 XXXX 1781095081110, Thread 12258: XXXX 1781095081110, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095081112 XXXX 1781095081111, Thread 12258: XXXX 1781095081111, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095081210 XXXX 1781095081210, Thread 12258: XXXX 1781095081210, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095081212 XXXX 1781095081212, Thread 12258: XXXX 1781095081212, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095081311 XXXX 1781095081311, Thread 12258: XXXX 1781095081311, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095081312 XXXX 1781095081312, Thread 12258: XXXX 1781095081312, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095081412 XXXX 1781095081412, Thread 12258: XXXX 1781095081412, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095081412 XXXX 1781095081412, Thread 12258: XXXX 1781095081412, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095081512 XXXX 1781095081512, Thread 12258: XXXX 1781095081512, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095081513 XXXX 1781095081513, Thread 12258: XXXX 1781095081513, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095081613 XXXX 1781095081613, Thread 12258: XXXX 1781095081613, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095081614 XXXX 1781095081614, Thread 12258: XXXX 1781095081614, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095081714 XXXX 1781095081714, Thread 12258: XXXX 1781095081714, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095081714 XXXX 1781095081714, Thread 12258: XXXX 1781095081714, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095081814 XXXX 1781095081814, Thread 12258: XXXX 1781095081814, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095081815 XXXX 1781095081815, Thread 12258: XXXX 1781095081815, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095081915 XXXX 1781095081915, Thread 12258: XXXX 1781095081915, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095081916 XXXX 1781095081916, Thread 12258: XXXX 1781095081916, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095082017 XXXX 1781095082017, Thread 12258: XXXX 1781095082017, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095082018 XXXX 1781095082018, Thread 12258: XXXX 1781095082018, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095082117 XXXX 1781095082117, Thread 12258: XXXX 1781095082117, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095082118 XXXX 1781095082118, Thread 12258: XXXX 1781095082118, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095082218 XXXX 1781095082218, Thread 12258: XXXX 1781095082218, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095082219 XXXX 1781095082219, Thread 12258: XXXX 1781095082219, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095082319 XXXX 1781095082319, Thread 12258: XXXX 1781095082319, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095082319 XXXX 1781095082319, Thread 12258: XXXX 1781095082319, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095082420 XXXX 1781095082420, Thread 12258: XXXX 1781095082420, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095082421 XXXX 1781095082421, Thread 12258: XXXX 1781095082421, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095082522 XXXX 1781095082522, Thread 12258: XXXX 1781095082522, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095082523 XXXX 1781095082523, Thread 12258: XXXX 1781095082523, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095082623 XXXX 1781095082623, Thread 12258: XXXX 1781095082623, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095082623 XXXX 1781095082623, Thread 12258: XXXX 1781095082623, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095082724 XXXX 1781095082724, Thread 12258: XXXX 1781095082724, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095082725 XXXX 1781095082725, Thread 12258: XXXX 1781095082725, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095082825 XXXX 1781095082825, Thread 12258: XXXX 1781095082825, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095082826 XXXX 1781095082826, Thread 12258: XXXX 1781095082826, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095082926 XXXX 1781095082926, Thread 12258: XXXX 1781095082926, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095082927 XXXX 1781095082927, Thread 12258: XXXX 1781095082927, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095083026 XXXX 1781095083026, Thread 12258: XXXX 1781095083026, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095083027 XXXX 1781095083027, Thread 12258: XXXX 1781095083027, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095083127 XXXX 1781095083127, Thread 12258: XXXX 1781095083127, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095083128 XXXX 1781095083128, Thread 12258: XXXX 1781095083128, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095083228 XXXX 1781095083228, Thread 12258: XXXX 1781095083228, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095083228 XXXX 1781095083228, Thread 12258: XXXX 1781095083228, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095083328 XXXX 1781095083328, Thread 12258: XXXX 1781095083328, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095083329 XXXX 1781095083329, Thread 12258: XXXX 1781095083329, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095083430 XXXX 1781095083430, Thread 12258: XXXX 1781095083430, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095083431 XXXX 1781095083431, Thread 12258: XXXX 1781095083431, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095083531 XXXX 1781095083531, Thread 12258: XXXX 1781095083531, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095083533 XXXX 1781095083533, Thread 12258: XXXX 1781095083533, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095083631 XXXX 1781095083631, Thread 12258: XXXX 1781095083631, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095083632 XXXX 1781095083632, Thread 12258: XXXX 1781095083632, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095083732 XXXX 1781095083732, Thread 12258: XXXX 1781095083732, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095083733 XXXX 1781095083733, Thread 12258: XXXX 1781095083733, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095083834 XXXX 1781095083834, Thread 12258: XXXX 1781095083834, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095083835 XXXX 1781095083835, Thread 12258: XXXX 1781095083835, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095083934 XXXX 1781095083934, Thread 12258: XXXX 1781095083934, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095083935 XXXX 1781095083935, Thread 12258: XXXX 1781095083935, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095084035 XXXX 1781095084035, Thread 12258: XXXX 1781095084035, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095084036 XXXX 1781095084036, Thread 12258: XXXX 1781095084036, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095084136 XXXX 1781095084136, Thread 12258: XXXX 1781095084136, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095084136 XXXX 1781095084136, Thread 12258: XXXX 1781095084136, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095084236 XXXX 1781095084236, Thread 12258: XXXX 1781095084236, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095084237 XXXX 1781095084237, Thread 12258: XXXX 1781095084237, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095084337 XXXX 1781095084337, Thread 12258: XXXX 1781095084337, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095084338 XXXX 1781095084338, Thread 12258: XXXX 1781095084338, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095084439 XXXX 1781095084439, Thread 12258: XXXX 1781095084439, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095084439 XXXX 1781095084439, Thread 12258: XXXX 1781095084439, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095084539 XXXX 1781095084539, Thread 12258: XXXX 1781095084539, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095084540 XXXX 1781095084540, Thread 12258: XXXX 1781095084540, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095084641 XXXX 1781095084641, Thread 12258: XXXX 1781095084641, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095084641 XXXX 1781095084641, Thread 12258: XXXX 1781095084641, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095084741 XXXX 1781095084741, Thread 12258: XXXX 1781095084741, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095084742 XXXX 1781095084742, Thread 12258: XXXX 1781095084742, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095084842 XXXX 1781095084842, Thread 12258: XXXX 1781095084842, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095084843 XXXX 1781095084843, Thread 12258: XXXX 1781095084843, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095084943 XXXX 1781095084943, Thread 12258: XXXX 1781095084943, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095084945 XXXX 1781095084945, Thread 12258: XXXX 1781095084945, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095085043 XXXX 1781095085043, Thread 12258: XXXX 1781095085043, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095085044 XXXX 1781095085044, Thread 12258: XXXX 1781095085044, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095085144 XXXX 1781095085144, Thread 12258: XXXX 1781095085144, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095085145 XXXX 1781095085145, Thread 12258: XXXX 1781095085145, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095085246 XXXX 1781095085246, Thread 12258: XXXX 1781095085246, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095085248 XXXX 1781095085248, Thread 12258: XXXX 1781095085248, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095085346 XXXX 1781095085346, Thread 12258: XXXX 1781095085346, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095085347 XXXX 1781095085347, Thread 12258: XXXX 1781095085347, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095085447 XXXX 1781095085447, Thread 12258: XXXX 1781095085447, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095085448 XXXX 1781095085448, Thread 12258: XXXX 1781095085448, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095085548 XXXX 1781095085548, Thread 12258: XXXX 1781095085548, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095085550 XXXX 1781095085550, Thread 12258: XXXX 1781095085550, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095085648 XXXX 1781095085648, Thread 12258: XXXX 1781095085648, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095085650 XXXX 1781095085650, Thread 12258: XXXX 1781095085650, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095085750 XXXX 1781095085750, Thread 12258: XXXX 1781095085750, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095085751 XXXX 1781095085751, Thread 12258: XXXX 1781095085751, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095085851 XXXX 1781095085851, Thread 12258: XXXX 1781095085851, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095085853 XXXX 1781095085853, Thread 12258: XXXX 1781095085853, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095085951 XXXX 1781095085951, Thread 12258: XXXX 1781095085951, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095085952 XXXX 1781095085952, Thread 12258: XXXX 1781095085952, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095086052 XXXX 1781095086052, Thread 12258: XXXX 1781095086052, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095086053 XXXX 1781095086053, Thread 12258: XXXX 1781095086053, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095086153 XXXX 1781095086153, Thread 12258: XXXX 1781095086153, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095086155 XXXX 1781095086155, Thread 12258: XXXX 1781095086155, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095086253 XXXX 1781095086253, Thread 12258: XXXX 1781095086253, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095086254 XXXX 1781095086254, Thread 12258: XXXX 1781095086254, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095086354 XXXX 1781095086354, Thread 12258: XXXX 1781095086354, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095086355 XXXX 1781095086355, Thread 12258: XXXX 1781095086355, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095086455 XXXX 1781095086455, Thread 12258: XXXX 1781095086455, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095086457 XXXX 1781095086457, Thread 12258: XXXX 1781095086457, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095086555 XXXX 1781095086555, Thread 12258: XXXX 1781095086555, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095086556 XXXX 1781095086556, Thread 12258: XXXX 1781095086556, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095086656 XXXX 1781095086656, Thread 12258: XXXX 1781095086656, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095086657 XXXX 1781095086657, Thread 12258: XXXX 1781095086657, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095086757 XXXX 1781095086757, Thread 12258: XXXX 1781095086757, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095086759 XXXX 1781095086759, Thread 12258: XXXX 1781095086759, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095086857 XXXX 1781095086857, Thread 12258: XXXX 1781095086857, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095086858 XXXX 1781095086858, Thread 12258: XXXX 1781095086858, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095086959 XXXX 1781095086959, Thread 12258: XXXX 1781095086959, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095086960 XXXX 1781095086960, Thread 12258: XXXX 1781095086960, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095087060 XXXX 1781095087060, Thread 12258: XXXX 1781095087060, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095087062 XXXX 1781095087062, Thread 12258: XXXX 1781095087062, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095087160 XXXX 1781095087160, Thread 12258: XXXX 1781095087160, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095087161 XXXX 1781095087161, Thread 12258: XXXX 1781095087161, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095087261 XXXX 1781095087261, Thread 12258: XXXX 1781095087261, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095087262 XXXX 1781095087262, Thread 12258: XXXX 1781095087262, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095087361 XXXX 1781095087361, Thread 12258: XXXX 1781095087361, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095087363 XXXX 1781095087363, Thread 12258: XXXX 1781095087363, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095087462 XXXX 1781095087462, Thread 12258: XXXX 1781095087462, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095087463 XXXX 1781095087463, Thread 12258: XXXX 1781095087463, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095087563 XXXX 1781095087563, Thread 12258: XXXX 1781095087563, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095087564 XXXX 1781095087564, Thread 12258: XXXX 1781095087564, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095087663 XXXX 1781095087663, Thread 12258: XXXX 1781095087663, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095087665 XXXX 1781095087665, Thread 12258: XXXX 1781095087665, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095087765 XXXX 1781095087765, Thread 12258: XXXX 1781095087765, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095087767 XXXX 1781095087767, Thread 12258: XXXX 1781095087767, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095087867 XXXX 1781095087867, Thread 12258: XXXX 1781095087867, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095087869 XXXX 1781095087869, Thread 12258: XXXX 1781095087869, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095087967 XXXX 1781095087967, Thread 12258: XXXX 1781095087967, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095087969 XXXX 1781095087969, Thread 12258: XXXX 1781095087969, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095088068 XXXX 1781095088068, Thread 12258: XXXX 1781095088068, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095088069 XXXX 1781095088069, Thread 12258: XXXX 1781095088069, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095088169 XXXX 1781095088169, Thread 12258: XXXX 1781095088169, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095088170 XXXX 1781095088170, Thread 12258: XXXX 1781095088170, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095088269 XXXX 1781095088269, Thread 12258: XXXX 1781095088269, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095088271 XXXX 1781095088271, Thread 12258: XXXX 1781095088271, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095088370 XXXX 1781095088370, Thread 12258: XXXX 1781095088370, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095088371 XXXX 1781095088371, Thread 12258: XXXX 1781095088371, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095088471 XXXX 1781095088471, Thread 12258: XXXX 1781095088471, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095088472 XXXX 1781095088472, Thread 12258: XXXX 1781095088472, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095088571 XXXX 1781095088571, Thread 12258: XXXX 1781095088571, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095088573 XXXX 1781095088573, Thread 12258: XXXX 1781095088573, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095088672 XXXX 1781095088672, Thread 12258: XXXX 1781095088672, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095088673 XXXX 1781095088673, Thread 12258: XXXX 1781095088673, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095088773 XXXX 1781095088773, Thread 12258: XXXX 1781095088773, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095088774 XXXX 1781095088774, Thread 12258: XXXX 1781095088774, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095088873 XXXX 1781095088873, Thread 12258: XXXX 1781095088873, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095088875 XXXX 1781095088875, Thread 12258: XXXX 1781095088875, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095088974 XXXX 1781095088974, Thread 12258: XXXX 1781095088974, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095088975 XXXX 1781095088975, Thread 12258: XXXX 1781095088975, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095089075 XXXX 1781095089075, Thread 12258: XXXX 1781095089075, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095089076 XXXX 1781095089076, Thread 12258: XXXX 1781095089076, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095089175 XXXX 1781095089175, Thread 12258: XXXX 1781095089175, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095089177 XXXX 1781095089177, Thread 12258: XXXX 1781095089177, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095089276 XXXX 1781095089276, Thread 12258: XXXX 1781095089276, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095089277 XXXX 1781095089277, Thread 12258: XXXX 1781095089277, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095089377 XXXX 1781095089377, Thread 12258: XXXX 1781095089377, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095089379 XXXX 1781095089379, Thread 12258: XXXX 1781095089378, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095089477 XXXX 1781095089477, Thread 12258: XXXX 1781095089477, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095089479 XXXX 1781095089479, Thread 12258: XXXX 1781095089479, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095089578 XXXX 1781095089578, Thread 12258: XXXX 1781095089578, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095089579 XXXX 1781095089579, Thread 12258: XXXX 1781095089579, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095089679 XXXX 1781095089679, Thread 12258: XXXX 1781095089679, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095089681 XXXX 1781095089681, Thread 12258: XXXX 1781095089681, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095089779 XXXX 1781095089779, Thread 12258: XXXX 1781095089779, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095089781 XXXX 1781095089781, Thread 12258: XXXX 1781095089781, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095089880 XXXX 1781095089880, Thread 12258: XXXX 1781095089880, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095089881 XXXX 1781095089881, Thread 12258: XXXX 1781095089881, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095089981 XXXX 1781095089981, Thread 12258: XXXX 1781095089981, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095089982 XXXX 1781095089982, Thread 12258: XXXX 1781095089982, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095090081 XXXX 1781095090081, Thread 12258: XXXX 1781095090081, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095090082 XXXX 1781095090082, Thread 12258: XXXX 1781095090082, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095090182 XXXX 1781095090182, Thread 12258: XXXX 1781095090182, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095090183 XXXX 1781095090183, Thread 12258: XXXX 1781095090183, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095090283 XXXX 1781095090283, Thread 12258: XXXX 1781095090283, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095090285 XXXX 1781095090285, Thread 12258: XXXX 1781095090285, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095090383 XXXX 1781095090383, Thread 12258: XXXX 1781095090383, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095090385 XXXX 1781095090385, Thread 12258: XXXX 1781095090385, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095090484 XXXX 1781095090484, Thread 12258: XXXX 1781095090484, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095090485 XXXX 1781095090485, Thread 12258: XXXX 1781095090485, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095090585 XXXX 1781095090585, Thread 12258: XXXX 1781095090585, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095090587 XXXX 1781095090587, Thread 12258: XXXX 1781095090586, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095090685 XXXX 1781095090685, Thread 12258: XXXX 1781095090685, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095090687 XXXX 1781095090687, Thread 12258: XXXX 1781095090687, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095090786 XXXX 1781095090786, Thread 12258: XXXX 1781095090786, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095090787 XXXX 1781095090787, Thread 12258: XXXX 1781095090787, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095090887 XXXX 1781095090887, Thread 12258: XXXX 1781095090887, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095090889 XXXX 1781095090889, Thread 12258: XXXX 1781095090889, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095090987 XXXX 1781095090987, Thread 12258: XXXX 1781095090987, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095090989 XXXX 1781095090989, Thread 12258: XXXX 1781095090989, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095091088 XXXX 1781095091088, Thread 12258: XXXX 1781095091088, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095091089 XXXX 1781095091089, Thread 12258: XXXX 1781095091089, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095091190 XXXX 1781095091190, Thread 12258: XXXX 1781095091190, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095091192 XXXX 1781095091192, Thread 12258: XXXX 1781095091192, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095091290 XXXX 1781095091290, Thread 12258: XXXX 1781095091290, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095091292 XXXX 1781095091292, Thread 12258: XXXX 1781095091292, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095091391 XXXX 1781095091391, Thread 12258: XXXX 1781095091391, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095091392 XXXX 1781095091392, Thread 12258: XXXX 1781095091392, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095091492 XXXX 1781095091492, Thread 12258: XXXX 1781095091492, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095091494 XXXX 1781095091494, Thread 12258: XXXX 1781095091494, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095091592 XXXX 1781095091592, Thread 12258: XXXX 1781095091592, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095091594 XXXX 1781095091594, Thread 12258: XXXX 1781095091594, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095091694 XXXX 1781095091694, Thread 12258: XXXX 1781095091694, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095091695 XXXX 1781095091695, Thread 12258: XXXX 1781095091695, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095091795 XXXX 1781095091795, Thread 12258: XXXX 1781095091795, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095091797 XXXX 1781095091797, Thread 12258: XXXX 1781095091797, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095091895 XXXX 1781095091895, Thread 12258: XXXX 1781095091895, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095091897 XXXX 1781095091897, Thread 12258: XXXX 1781095091897, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095091997 XXXX 1781095091997, Thread 12258: XXXX 1781095091997, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095091998 XXXX 1781095091998, Thread 12258: XXXX 1781095091998, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095092098 XXXX 1781095092098, Thread 12258: XXXX 1781095092098, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095092100 XXXX 1781095092100, Thread 12258: XXXX 1781095092100, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095092199 XXXX 1781095092199, Thread 12258: XXXX 1781095092199, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095092200 XXXX 1781095092200, Thread 12258: XXXX 1781095092200, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095092300 XXXX 1781095092300, Thread 12258: XXXX 1781095092300, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095092301 XXXX 1781095092301, Thread 12258: XXXX 1781095092301, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095092401 XXXX 1781095092401, Thread 12258: XXXX 1781095092401, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095092403 XXXX 1781095092403, Thread 12258: XXXX 1781095092403, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095092501 XXXX 1781095092501, Thread 12258: XXXX 1781095092501, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095092503 XXXX 1781095092503, Thread 12258: XXXX 1781095092503, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095092603 XXXX 1781095092603, Thread 12258: XXXX 1781095092603, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095092604 XXXX 1781095092604, Thread 12258: XXXX 1781095092604, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095092704 XXXX 1781095092704, Thread 12258: XXXX 1781095092704, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095092706 XXXX 1781095092706, Thread 12258: XXXX 1781095092706, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095092804 XXXX 1781095092804, Thread 12258: XXXX 1781095092804, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095092805 XXXX 1781095092805, Thread 12258: XXXX 1781095092805, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095092905 XXXX 1781095092905, Thread 12258: XXXX 1781095092905, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095092906 XXXX 1781095092906, Thread 12258: XXXX 1781095092906, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095093006 XXXX 1781095093006, Thread 12258: XXXX 1781095093006, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095093008 XXXX 1781095093008, Thread 12258: XXXX 1781095093008, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095093106 XXXX 1781095093106, Thread 12258: XXXX 1781095093106, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095093107 XXXX 1781095093107, Thread 12258: XXXX 1781095093107, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095093207 XXXX 1781095093207, Thread 12258: XXXX 1781095093207, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095093208 XXXX 1781095093208, Thread 12258: XXXX 1781095093208, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095093308 XXXX 1781095093308, Thread 12258: XXXX 1781095093308, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095093310 XXXX 1781095093310, Thread 12258: XXXX 1781095093310, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095093408 XXXX 1781095093408, Thread 12258: XXXX 1781095093408, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095093409 XXXX 1781095093409, Thread 12258: XXXX 1781095093409, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095093509 XXXX 1781095093509, Thread 12258: XXXX 1781095093509, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095093510 XXXX 1781095093510, Thread 12258: XXXX 1781095093510, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095093610 XXXX 1781095093610, Thread 12258: XXXX 1781095093610, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095093611 XXXX 1781095093611, Thread 12258: XXXX 1781095093611, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095093710 XXXX 1781095093710, Thread 12258: XXXX 1781095093710, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095093711 XXXX 1781095093711, Thread 12258: XXXX 1781095093711, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095093811 XXXX 1781095093811, Thread 12258: XXXX 1781095093811, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095093812 XXXX 1781095093812, Thread 12258: XXXX 1781095093812, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095093912 XXXX 1781095093912, Thread 12258: XXXX 1781095093912, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095093914 XXXX 1781095093914, Thread 12258: XXXX 1781095093914, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095094012 XXXX 1781095094012, Thread 12258: XXXX 1781095094012, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095094013 XXXX 1781095094013, Thread 12258: XXXX 1781095094013, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095094113 XXXX 1781095094113, Thread 12258: XXXX 1781095094113, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095094114 XXXX 1781095094114, Thread 12258: XXXX 1781095094114, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095094215 XXXX 1781095094215, Thread 12258: XXXX 1781095094215, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095094217 XXXX 1781095094217, Thread 12258: XXXX 1781095094217, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095094315 XXXX 1781095094315, Thread 12258: XXXX 1781095094315, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095094317 XXXX 1781095094317, Thread 12258: XXXX 1781095094317, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095094416 XXXX 1781095094416, Thread 12258: XXXX 1781095094416, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095094417 XXXX 1781095094417, Thread 12258: XXXX 1781095094417, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095094517 XXXX 1781095094517, Thread 12258: XXXX 1781095094517, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095094519 XXXX 1781095094519, Thread 12258: XXXX 1781095094519, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095094617 XXXX 1781095094617, Thread 12258: XXXX 1781095094617, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095094618 XXXX 1781095094618, Thread 12258: XXXX 1781095094618, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095094718 XXXX 1781095094718, Thread 12258: XXXX 1781095094718, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095094719 XXXX 1781095094719, Thread 12258: XXXX 1781095094719, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095094819 XXXX 1781095094819, Thread 12258: XXXX 1781095094819, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095094821 XXXX 1781095094821, Thread 12258: XXXX 1781095094821, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095094919 XXXX 1781095094919, Thread 12258: XXXX 1781095094919, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095094920 XXXX 1781095094920, Thread 12258: XXXX 1781095094920, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095095020 XXXX 1781095095020, Thread 12258: XXXX 1781095095020, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095095021 XXXX 1781095095021, Thread 12258: XXXX 1781095095021, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095095121 XXXX 1781095095121, Thread 12258: XXXX 1781095095121, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095095122 XXXX 1781095095122, Thread 12258: XXXX 1781095095122, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095095221 XXXX 1781095095221, Thread 12258: XXXX 1781095095221, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095095222 XXXX 1781095095222, Thread 12258: XXXX 1781095095222, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095095322 XXXX 1781095095322, Thread 12258: XXXX 1781095095322, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095095323 XXXX 1781095095323, Thread 12258: XXXX 1781095095323, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095095422 XXXX 1781095095422, Thread 12258: XXXX 1781095095422, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095095424 XXXX 1781095095424, Thread 12258: XXXX 1781095095424, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095095523 XXXX 1781095095523, Thread 12258: XXXX 1781095095523, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095095524 XXXX 1781095095524, Thread 12258: XXXX 1781095095524, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095095624 XXXX 1781095095624, Thread 12258: XXXX 1781095095624, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095095625 XXXX 1781095095625, Thread 12258: XXXX 1781095095625, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095095725 XXXX 1781095095725, Thread 12258: XXXX 1781095095725, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095095727 XXXX 1781095095727, Thread 12258: XXXX 1781095095727, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095095826 XXXX 1781095095826, Thread 12258: XXXX 1781095095826, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095095827 XXXX 1781095095827, Thread 12258: XXXX 1781095095827, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095095928 XXXX 1781095095928, Thread 12258: XXXX 1781095095928, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095095929 XXXX 1781095095929, Thread 12258: XXXX 1781095095929, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095096028 XXXX 1781095096028, Thread 12258: XXXX 1781095096028, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095096030 XXXX 1781095096030, Thread 12258: XXXX 1781095096030, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095096129 XXXX 1781095096129, Thread 12258: XXXX 1781095096129, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095096130 XXXX 1781095096130, Thread 12258: XXXX 1781095096130, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095096230 XXXX 1781095096230, Thread 12258: XXXX 1781095096230, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095096232 XXXX 1781095096232, Thread 12258: XXXX 1781095096232, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095096330 XXXX 1781095096330, Thread 12258: XXXX 1781095096330, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095096332 XXXX 1781095096332, Thread 12258: XXXX 1781095096332, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095096431 XXXX 1781095096431, Thread 12258: XXXX 1781095096431, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095096432 XXXX 1781095096432, Thread 12258: XXXX 1781095096432, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095096532 XXXX 1781095096532, Thread 12258: XXXX 1781095096532, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095096533 XXXX 1781095096533, Thread 12258: XXXX 1781095096533, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095096632 XXXX 1781095096632, Thread 12258: XXXX 1781095096632, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095096633 XXXX 1781095096633, Thread 12258: XXXX 1781095096633, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095096733 XXXX 1781095096733, Thread 12258: XXXX 1781095096733, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095096734 XXXX 1781095096734, Thread 12258: XXXX 1781095096734, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095096834 XXXX 1781095096834, Thread 12258: XXXX 1781095096834, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095096836 XXXX 1781095096836, Thread 12258: XXXX 1781095096835, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095096934 XXXX 1781095096934, Thread 12258: XXXX 1781095096934, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095096936 XXXX 1781095096936, Thread 12258: XXXX 1781095096936, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095097035 XXXX 1781095097035, Thread 12258: XXXX 1781095097035, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095097036 XXXX 1781095097036, Thread 12258: XXXX 1781095097036, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095097136 XXXX 1781095097136, Thread 12258: XXXX 1781095097136, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095097138 XXXX 1781095097138, Thread 12258: XXXX 1781095097138, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095097236 XXXX 1781095097236, Thread 12258: XXXX 1781095097236, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095097238 XXXX 1781095097238, Thread 12258: XXXX 1781095097238, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095097337 XXXX 1781095097337, Thread 12258: XXXX 1781095097337, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095097338 XXXX 1781095097338, Thread 12258: XXXX 1781095097338, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095097439 XXXX 1781095097439, Thread 12258: XXXX 1781095097439, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095097441 XXXX 1781095097441, Thread 12258: XXXX 1781095097441, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095097539 XXXX 1781095097539, Thread 12258: XXXX 1781095097539, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095097541 XXXX 1781095097541, Thread 12258: XXXX 1781095097541, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095097641 XXXX 1781095097641, Thread 12258: XXXX 1781095097641, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095097642 XXXX 1781095097642, Thread 12258: XXXX 1781095097642, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095097743 XXXX 1781095097743, Thread 12258: XXXX 1781095097743, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095097745 XXXX 1781095097745, Thread 12258: XXXX 1781095097745, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095097843 XXXX 1781095097843, Thread 12258: XXXX 1781095097843, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095097844 XXXX 1781095097844, Thread 12258: XXXX 1781095097844, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095097944 XXXX 1781095097944, Thread 12258: XXXX 1781095097944, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095097945 XXXX 1781095097945, Thread 12258: XXXX 1781095097945, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095098045 XXXX 1781095098045, Thread 12258: XXXX 1781095098045, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095098047 XXXX 1781095098047, Thread 12258: XXXX 1781095098047, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095098145 XXXX 1781095098145, Thread 12258: XXXX 1781095098145, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095098146 XXXX 1781095098146, Thread 12258: XXXX 1781095098146, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095098246 XXXX 1781095098246, Thread 12258: XXXX 1781095098246, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095098247 XXXX 1781095098247, Thread 12258: XXXX 1781095098247, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095098347 XXXX 1781095098347, Thread 12258: XXXX 1781095098347, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095098349 XXXX 1781095098349, Thread 12258: XXXX 1781095098349, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095098447 XXXX 1781095098447, Thread 12258: XXXX 1781095098447, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095098448 XXXX 1781095098448, Thread 12258: XXXX 1781095098448, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095098548 XXXX 1781095098548, Thread 12258: XXXX 1781095098548, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095098549 XXXX 1781095098549, Thread 12258: XXXX 1781095098549, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095098649 XXXX 1781095098649, Thread 12258: XXXX 1781095098649, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095098650 XXXX 1781095098650, Thread 12258: XXXX 1781095098650, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095098749 XXXX 1781095098749, Thread 12258: XXXX 1781095098749, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095098750 XXXX 1781095098750, Thread 12258: XXXX 1781095098750, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095098850 XXXX 1781095098850, Thread 12258: XXXX 1781095098850, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095098851 XXXX 1781095098851, Thread 12258: XXXX 1781095098851, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095098951 XXXX 1781095098951, Thread 12258: XXXX 1781095098951, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095098953 XXXX 1781095098953, Thread 12258: XXXX 1781095098953, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095099051 XXXX 1781095099051, Thread 12258: XXXX 1781095099051, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095099052 XXXX 1781095099052, Thread 12258: XXXX 1781095099052, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095099152 XXXX 1781095099152, Thread 12258: XXXX 1781095099152, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095099153 XXXX 1781095099153, Thread 12258: XXXX 1781095099153, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095099254 XXXX 1781095099254, Thread 12258: XXXX 1781095099254, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095099256 XXXX 1781095099256, Thread 12258: XXXX 1781095099256, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095099354 XXXX 1781095099354, Thread 12258: XXXX 1781095099354, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095099355 XXXX 1781095099355, Thread 12258: XXXX 1781095099355, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095099455 XXXX 1781095099455, Thread 12258: XXXX 1781095099455, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095099456 XXXX 1781095099456, Thread 12258: XXXX 1781095099456, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095099556 XXXX 1781095099556, Thread 12258: XXXX 1781095099556, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095099558 XXXX 1781095099558, Thread 12258: XXXX 1781095099558, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095099656 XXXX 1781095099656, Thread 12258: XXXX 1781095099656, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095099657 XXXX 1781095099657, Thread 12258: XXXX 1781095099657, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095099757 XXXX 1781095099757, Thread 12258: XXXX 1781095099757, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095099758 XXXX 1781095099758, Thread 12258: XXXX 1781095099758, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095099858 XXXX 1781095099858, Thread 12258: XXXX 1781095099858, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095099860 XXXX 1781095099860, Thread 12258: XXXX 1781095099860, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095099958 XXXX 1781095099958, Thread 12258: XXXX 1781095099958, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095099959 XXXX 1781095099959, Thread 12258: XXXX 1781095099959, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095100060 XXXX 1781095100060, Thread 12258: XXXX 1781095100060, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095100061 XXXX 1781095100061, Thread 12258: XXXX 1781095100061, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095100161 XXXX 1781095100161, Thread 12258: XXXX 1781095100161, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095100161 XXXX 1781095100161, Thread 12258: XXXX 1781095100161, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095100261 XXXX 1781095100261, Thread 12258: XXXX 1781095100261, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095100262 XXXX 1781095100262, Thread 12258: XXXX 1781095100262, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095100362 XXXX 1781095100362, Thread 12258: XXXX 1781095100362, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095100363 XXXX 1781095100363, Thread 12258: XXXX 1781095100363, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095100463 XXXX 1781095100463, Thread 12258: XXXX 1781095100463, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095100465 XXXX 1781095100465, Thread 12258: XXXX 1781095100465, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095100563 XXXX 1781095100563, Thread 12258: XXXX 1781095100563, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095100564 XXXX 1781095100564, Thread 12258: XXXX 1781095100564, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095100664 XXXX 1781095100664, Thread 12258: XXXX 1781095100664, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095100665 XXXX 1781095100665, Thread 12258: XXXX 1781095100665, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095100765 XXXX 1781095100765, Thread 12258: XXXX 1781095100765, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095100767 XXXX 1781095100767, Thread 12258: XXXX 1781095100767, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095100866 XXXX 1781095100866, Thread 12258: XXXX 1781095100866, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095100867 XXXX 1781095100867, Thread 12258: XXXX 1781095100867, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095100967 XXXX 1781095100967, Thread 12258: XXXX 1781095100967, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095100968 XXXX 1781095100968, Thread 12258: XXXX 1781095100968, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095101068 XXXX 1781095101068, Thread 12258: XXXX 1781095101068, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095101070 XXXX 1781095101070, Thread 12258: XXXX 1781095101070, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095101168 XXXX 1781095101168, Thread 12258: XXXX 1781095101168, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095101169 XXXX 1781095101169, Thread 12258: XXXX 1781095101169, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095101269 XXXX 1781095101269, Thread 12258: XXXX 1781095101269, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095101270 XXXX 1781095101270, Thread 12258: XXXX 1781095101270, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095101370 XXXX 1781095101370, Thread 12258: XXXX 1781095101370, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095101371 XXXX 1781095101371, Thread 12258: XXXX 1781095101371, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095101470 XXXX 1781095101470, Thread 12258: XXXX 1781095101470, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095101471 XXXX 1781095101471, Thread 12258: XXXX 1781095101471, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095101571 XXXX 1781095101571, Thread 12258: XXXX 1781095101571, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095101572 XXXX 1781095101572, Thread 12258: XXXX 1781095101572, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095101672 XXXX 1781095101672, Thread 12258: XXXX 1781095101672, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095101674 XXXX 1781095101674, Thread 12258: XXXX 1781095101674, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095101772 XXXX 1781095101772, Thread 12258: XXXX 1781095101772, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095101773 XXXX 1781095101773, Thread 12258: XXXX 1781095101773, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095101873 XXXX 1781095101873, Thread 12258: XXXX 1781095101873, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095101874 XXXX 1781095101874, Thread 12258: XXXX 1781095101874, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095101974 XXXX 1781095101974, Thread 12258: XXXX 1781095101974, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095101975 XXXX 1781095101975, Thread 12258: XXXX 1781095101975, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095102074 XXXX 1781095102074, Thread 12258: XXXX 1781095102074, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095102075 XXXX 1781095102075, Thread 12258: XXXX 1781095102075, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095102175 XXXX 1781095102175, Thread 12258: XXXX 1781095102175, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095102176 XXXX 1781095102176, Thread 12258: XXXX 1781095102176, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095102276 XXXX 1781095102276, Thread 12258: XXXX 1781095102276, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095102277 XXXX 1781095102277, Thread 12258: XXXX 1781095102277, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095102376 XXXX 1781095102376, Thread 12258: XXXX 1781095102376, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095102377 XXXX 1781095102377, Thread 12258: XXXX 1781095102377, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095102477 XXXX 1781095102477, Thread 12258: XXXX 1781095102477, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095102478 XXXX 1781095102478, Thread 12258: XXXX 1781095102478, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095102578 XXXX 1781095102578, Thread 12258: XXXX 1781095102578, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095102579 XXXX 1781095102579, Thread 12258: XXXX 1781095102579, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095102678 XXXX 1781095102678, Thread 12258: XXXX 1781095102678, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095102679 XXXX 1781095102679, Thread 12258: XXXX 1781095102679, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095102779 XXXX 1781095102779, Thread 12258: XXXX 1781095102779, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095102780 XXXX 1781095102780, Thread 12258: XXXX 1781095102780, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095102880 XXXX 1781095102880, Thread 12258: XXXX 1781095102880, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095102882 XXXX 1781095102882, Thread 12258: XXXX 1781095102882, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095102980 XXXX 1781095102980, Thread 12258: XXXX 1781095102980, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095102981 XXXX 1781095102981, Thread 12258: XXXX 1781095102981, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095103081 XXXX 1781095103081, Thread 12258: XXXX 1781095103081, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095103082 XXXX 1781095103082, Thread 12258: XXXX 1781095103082, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095103182 XXXX 1781095103182, Thread 12258: XXXX 1781095103182, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095103183 XXXX 1781095103183, Thread 12258: XXXX 1781095103183, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095103282 XXXX 1781095103282, Thread 12258: XXXX 1781095103282, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095103283 XXXX 1781095103283, Thread 12258: XXXX 1781095103283, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095103383 XXXX 1781095103383, Thread 12258: XXXX 1781095103383, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095103385 XXXX 1781095103385, Thread 12258: XXXX 1781095103385, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095103483 XXXX 1781095103483, Thread 12258: XXXX 1781095103483, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095103485 XXXX 1781095103485, Thread 12258: XXXX 1781095103485, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095103584 XXXX 1781095103584, Thread 12258: XXXX 1781095103584, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095103585 XXXX 1781095103585, Thread 12258: XXXX 1781095103585, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095103686 XXXX 1781095103686, Thread 12258: XXXX 1781095103686, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095103686 XXXX 1781095103686, Thread 12258: XXXX 1781095103686, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095103787 XXXX 1781095103787, Thread 12258: XXXX 1781095103787, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095103789 XXXX 1781095103789, Thread 12258: XXXX 1781095103789, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095103888 XXXX 1781095103888, Thread 12258: XXXX 1781095103888, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095103889 XXXX 1781095103889, Thread 12258: XXXX 1781095103889, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095103989 XXXX 1781095103989, Thread 12258: XXXX 1781095103989, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095103991 XXXX 1781095103991, Thread 12258: XXXX 1781095103991, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095104089 XXXX 1781095104089, Thread 12258: XXXX 1781095104089, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095104091 XXXX 1781095104091, Thread 12258: XXXX 1781095104091, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095104191 XXXX 1781095104191, Thread 12258: XXXX 1781095104191, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095104192 XXXX 1781095104192, Thread 12258: XXXX 1781095104192, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095104292 XXXX 1781095104292, Thread 12258: XXXX 1781095104292, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095104293 XXXX 1781095104293, Thread 12258: XXXX 1781095104293, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095104392 XXXX 1781095104392, Thread 12258: XXXX 1781095104392, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095104393 XXXX 1781095104393, Thread 12258: XXXX 1781095104393, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095104493 XXXX 1781095104493, Thread 12258: XXXX 1781095104493, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095104494 XXXX 1781095104494, Thread 12258: XXXX 1781095104494, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095104594 XXXX 1781095104594, Thread 12258: XXXX 1781095104594, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095104594 XXXX 1781095104594, Thread 12258: XXXX 1781095104594, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095104694 XXXX 1781095104694, Thread 12258: XXXX 1781095104694, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095104695 XXXX 1781095104695, Thread 12258: XXXX 1781095104695, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095104795 XXXX 1781095104795, Thread 12258: XXXX 1781095104795, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095104796 XXXX 1781095104796, Thread 12258: XXXX 1781095104796, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095104896 XXXX 1781095104896, Thread 12258: XXXX 1781095104896, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095104898 XXXX 1781095104898, Thread 12258: XXXX 1781095104898, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095104996 XXXX 1781095104996, Thread 12258: XXXX 1781095104996, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095104998 XXXX 1781095104998, Thread 12258: XXXX 1781095104998, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095105097 XXXX 1781095105097, Thread 12258: XXXX 1781095105097, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095105098 XXXX 1781095105098, Thread 12258: XXXX 1781095105098, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095105198 XXXX 1781095105198, Thread 12258: XXXX 1781095105198, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095105198 XXXX 1781095105198, Thread 12258: XXXX 1781095105198, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095105298 XXXX 1781095105298, Thread 12258: XXXX 1781095105298, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095105299 XXXX 1781095105299, Thread 12258: XXXX 1781095105299, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095105399 XXXX 1781095105399, Thread 12258: XXXX 1781095105399, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095105400 XXXX 1781095105400, Thread 12258: XXXX 1781095105400, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095105501 XXXX 1781095105501, Thread 12258: XXXX 1781095105501, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095105503 XXXX 1781095105503, Thread 12258: XXXX 1781095105503, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095105601 XXXX 1781095105601, Thread 12258: XXXX 1781095105601, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095105602 XXXX 1781095105602, Thread 12258: XXXX 1781095105602, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095105702 XXXX 1781095105702, Thread 12258: XXXX 1781095105702, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095105703 XXXX 1781095105703, Thread 12258: XXXX 1781095105703, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095105803 XXXX 1781095105803, Thread 12258: XXXX 1781095105803, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095105803 XXXX 1781095105803, Thread 12258: XXXX 1781095105803, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095105903 XXXX 1781095105903, Thread 12258: XXXX 1781095105903, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095105904 XXXX 1781095105904, Thread 12258: XXXX 1781095105904, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095106004 XXXX 1781095106004, Thread 12258: XXXX 1781095106004, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095106005 XXXX 1781095106005, Thread 12258: XXXX 1781095106005, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095106105 XXXX 1781095106105, Thread 12258: XXXX 1781095106105, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095106107 XXXX 1781095106107, Thread 12258: XXXX 1781095106107, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095106205 XXXX 1781095106205, Thread 12258: XXXX 1781095106205, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095106206 XXXX 1781095106206, Thread 12258: XXXX 1781095106206, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095106306 XXXX 1781095106306, Thread 12258: XXXX 1781095106306, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095106307 XXXX 1781095106307, Thread 12258: XXXX 1781095106307, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095106408 XXXX 1781095106408, Thread 12258: XXXX 1781095106408, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095106410 XXXX 1781095106410, Thread 12258: XXXX 1781095106410, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095106508 XXXX 1781095106508, Thread 12258: XXXX 1781095106508, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095106509 XXXX 1781095106509, Thread 12258: XXXX 1781095106509, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095106610 XXXX 1781095106610, Thread 12258: XXXX 1781095106610, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095106611 XXXX 1781095106611, Thread 12258: XXXX 1781095106611, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095106711 XXXX 1781095106711, Thread 12258: XXXX 1781095106711, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095106711 XXXX 1781095106711, Thread 12258: XXXX 1781095106711, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095106811 XXXX 1781095106811, Thread 12258: XXXX 1781095106811, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095106812 XXXX 1781095106812, Thread 12258: XXXX 1781095106812, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095106912 XXXX 1781095106912, Thread 12258: XXXX 1781095106912, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095106913 XXXX 1781095106913, Thread 12258: XXXX 1781095106913, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095107013 XXXX 1781095107013, Thread 12258: XXXX 1781095107013, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095107015 XXXX 1781095107015, Thread 12258: XXXX 1781095107015, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095107113 XXXX 1781095107113, Thread 12258: XXXX 1781095107113, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095107114 XXXX 1781095107114, Thread 12258: XXXX 1781095107114, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095107214 XXXX 1781095107214, Thread 12258: XXXX 1781095107214, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095107215 XXXX 1781095107215, Thread 12258: XXXX 1781095107215, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095107316 XXXX 1781095107316, Thread 12258: XXXX 1781095107316, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095107318 XXXX 1781095107318, Thread 12258: XXXX 1781095107318, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095107416 XXXX 1781095107416, Thread 12258: XXXX 1781095107416, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095107417 XXXX 1781095107417, Thread 12258: XXXX 1781095107417, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095107517 XXXX 1781095107517, Thread 12258: XXXX 1781095107517, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095107518 XXXX 1781095107518, Thread 12258: XXXX 1781095107518, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095107618 XXXX 1781095107618, Thread 12258: XXXX 1781095107618, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095107620 XXXX 1781095107620, Thread 12258: XXXX 1781095107620, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095107718 XXXX 1781095107718, Thread 12258: XXXX 1781095107718, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095107719 XXXX 1781095107719, Thread 12258: XXXX 1781095107719, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095107819 XXXX 1781095107819, Thread 12258: XXXX 1781095107819, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095107820 XXXX 1781095107820, Thread 12258: XXXX 1781095107820, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095107920 XXXX 1781095107920, Thread 12258: XXXX 1781095107920, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095107922 XXXX 1781095107922, Thread 12258: XXXX 1781095107922, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095108020 XXXX 1781095108020, Thread 12258: XXXX 1781095108020, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095108021 XXXX 1781095108021, Thread 12258: XXXX 1781095108021, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095108121 XXXX 1781095108121, Thread 12258: XXXX 1781095108121, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095108122 XXXX 1781095108122, Thread 12258: XXXX 1781095108122, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095108222 XXXX 1781095108222, Thread 12258: XXXX 1781095108222, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095108223 XXXX 1781095108223, Thread 12258: XXXX 1781095108223, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095108322 XXXX 1781095108322, Thread 12258: XXXX 1781095108322, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095108323 XXXX 1781095108323, Thread 12258: XXXX 1781095108323, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095108423 XXXX 1781095108423, Thread 12258: XXXX 1781095108423, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095108424 XXXX 1781095108424, Thread 12258: XXXX 1781095108424, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095108524 XXXX 1781095108524, Thread 12258: XXXX 1781095108524, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095108526 XXXX 1781095108526, Thread 12258: XXXX 1781095108526, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095108624 XXXX 1781095108624, Thread 12258: XXXX 1781095108624, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095108625 XXXX 1781095108625, Thread 12258: XXXX 1781095108625, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095108725 XXXX 1781095108725, Thread 12258: XXXX 1781095108725, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095108726 XXXX 1781095108726, Thread 12258: XXXX 1781095108726, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095108826 XXXX 1781095108826, Thread 12258: XXXX 1781095108826, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095108828 XXXX 1781095108828, Thread 12258: XXXX 1781095108828, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095108927 XXXX 1781095108927, Thread 12258: XXXX 1781095108926, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095108928 XXXX 1781095108928, Thread 12258: XXXX 1781095108928, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095109028 XXXX 1781095109028, Thread 12258: XXXX 1781095109028, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095109029 XXXX 1781095109029, Thread 12258: XXXX 1781095109029, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095109129 XXXX 1781095109129, Thread 12258: XXXX 1781095109129, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095109131 XXXX 1781095109131, Thread 12258: XXXX 1781095109131, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095109229 XXXX 1781095109229, Thread 12258: XXXX 1781095109229, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095109230 XXXX 1781095109230, Thread 12258: XXXX 1781095109230, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095109330 XXXX 1781095109330, Thread 12258: XXXX 1781095109330, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095109331 XXXX 1781095109331, Thread 12258: XXXX 1781095109331, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095109431 XXXX 1781095109431, Thread 12258: XXXX 1781095109431, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095109433 XXXX 1781095109433, Thread 12258: XXXX 1781095109433, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095109531 XXXX 1781095109531, Thread 12258: XXXX 1781095109531, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095109532 XXXX 1781095109532, Thread 12258: XXXX 1781095109532, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095109633 XXXX 1781095109633, Thread 12258: XXXX 1781095109633, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095109634 XXXX 1781095109634, Thread 12258: XXXX 1781095109634, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095109734 XXXX 1781095109734, Thread 12258: XXXX 1781095109734, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095109735 XXXX 1781095109735, Thread 12258: XXXX 1781095109735, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095109834 XXXX 1781095109834, Thread 12258: XXXX 1781095109834, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095109835 XXXX 1781095109835, Thread 12258: XXXX 1781095109835, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095109935 XXXX 1781095109935, Thread 12258: XXXX 1781095109935, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095109936 XXXX 1781095109936, Thread 12258: XXXX 1781095109936, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095110036 XXXX 1781095110036, Thread 12258: XXXX 1781095110036, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095110038 XXXX 1781095110038, Thread 12258: XXXX 1781095110038, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095110136 XXXX 1781095110136, Thread 12258: XXXX 1781095110136, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095110137 XXXX 1781095110137, Thread 12258: XXXX 1781095110137, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095110237 XXXX 1781095110237, Thread 12258: XXXX 1781095110237, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095110238 XXXX 1781095110238, Thread 12258: XXXX 1781095110238, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095110338 XXXX 1781095110338, Thread 12258: XXXX 1781095110338, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095110340 XXXX 1781095110340, Thread 12258: XXXX 1781095110340, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095110438 XXXX 1781095110438, Thread 12258: XXXX 1781095110438, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095110439 XXXX 1781095110439, Thread 12258: XXXX 1781095110439, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095110539 XXXX 1781095110539, Thread 12258: XXXX 1781095110539, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095110540 XXXX 1781095110540, Thread 12258: XXXX 1781095110540, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095110640 XXXX 1781095110640, Thread 12258: XXXX 1781095110640, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095110642 XXXX 1781095110642, Thread 12258: XXXX 1781095110642, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095110740 XXXX 1781095110740, Thread 12258: XXXX 1781095110740, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095110741 XXXX 1781095110741, Thread 12258: XXXX 1781095110741, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095110841 XXXX 1781095110841, Thread 12258: XXXX 1781095110841, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095110842 XXXX 1781095110842, Thread 12258: XXXX 1781095110842, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095110942 XXXX 1781095110942, Thread 12258: XXXX 1781095110942, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095110944 XXXX 1781095110944, Thread 12258: XXXX 1781095110944, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095111042 XXXX 1781095111042, Thread 12258: XXXX 1781095111042, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095111043 XXXX 1781095111043, Thread 12258: XXXX 1781095111043, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095111143 XXXX 1781095111143, Thread 12258: XXXX 1781095111143, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095111144 XXXX 1781095111144, Thread 12258: XXXX 1781095111144, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095111244 XXXX 1781095111244, Thread 12258: XXXX 1781095111244, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095111245 XXXX 1781095111245, Thread 12258: XXXX 1781095111245, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095111344 XXXX 1781095111344, Thread 12258: XXXX 1781095111344, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095111345 XXXX 1781095111345, Thread 12258: XXXX 1781095111345, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095111445 XXXX 1781095111445, Thread 12258: XXXX 1781095111445, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095111446 XXXX 1781095111446, Thread 12258: XXXX 1781095111446, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095111546 XXXX 1781095111546, Thread 12258: XXXX 1781095111546, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095111548 XXXX 1781095111548, Thread 12258: XXXX 1781095111548, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095111647 XXXX 1781095111647, Thread 12258: XXXX 1781095111647, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095111648 XXXX 1781095111648, Thread 12258: XXXX 1781095111648, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095111748 XXXX 1781095111748, Thread 12258: XXXX 1781095111748, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095111749 XXXX 1781095111749, Thread 12258: XXXX 1781095111749, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095111848 XXXX 1781095111848, Thread 12258: XXXX 1781095111848, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095111849 XXXX 1781095111849, Thread 12258: XXXX 1781095111849, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095111949 XXXX 1781095111949, Thread 12258: XXXX 1781095111949, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095111950 XXXX 1781095111950, Thread 12258: XXXX 1781095111950, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095112050 XXXX 1781095112050, Thread 12258: XXXX 1781095112050, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095112050 XXXX 1781095112050, Thread 12258: XXXX 1781095112050, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095112150 XXXX 1781095112150, Thread 12258: XXXX 1781095112150, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095112151 XXXX 1781095112151, Thread 12258: XXXX 1781095112151, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095112251 XXXX 1781095112251, Thread 12258: XXXX 1781095112251, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095112252 XXXX 1781095112252, Thread 12258: XXXX 1781095112252, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095112352 XXXX 1781095112352, Thread 12258: XXXX 1781095112352, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095112354 XXXX 1781095112354, Thread 12258: XXXX 1781095112354, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095112452 XXXX 1781095112452, Thread 12258: XXXX 1781095112452, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095112454 XXXX 1781095112454, Thread 12258: XXXX 1781095112454, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095112553 XXXX 1781095112553, Thread 12258: XXXX 1781095112553, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095112554 XXXX 1781095112554, Thread 12258: XXXX 1781095112554, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095112654 XXXX 1781095112654, Thread 12258: XXXX 1781095112654, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095112656 XXXX 1781095112656, Thread 12258: XXXX 1781095112656, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095112754 XXXX 1781095112754, Thread 12258: XXXX 1781095112754, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095112755 XXXX 1781095112755, Thread 12258: XXXX 1781095112755, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095112855 XXXX 1781095112855, Thread 12258: XXXX 1781095112855, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095112856 XXXX 1781095112856, Thread 12258: XXXX 1781095112856, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095112957 XXXX 1781095112957, Thread 12258: XXXX 1781095112957, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095112959 XXXX 1781095112959, Thread 12258: XXXX 1781095112959, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095113057 XXXX 1781095113057, Thread 12258: XXXX 1781095113057, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095113058 XXXX 1781095113058, Thread 12258: XXXX 1781095113058, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095113159 XXXX 1781095113159, Thread 12258: XXXX 1781095113159, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095113160 XXXX 1781095113160, Thread 12258: XXXX 1781095113160, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095113260 XXXX 1781095113260, Thread 12258: XXXX 1781095113260, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095113261 XXXX 1781095113261, Thread 12258: XXXX 1781095113261, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095113360 XXXX 1781095113360, Thread 12258: XXXX 1781095113360, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095113362 XXXX 1781095113362, Thread 12258: XXXX 1781095113362, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095113461 XXXX 1781095113461, Thread 12258: XXXX 1781095113461, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095113462 XXXX 1781095113462, Thread 12258: XXXX 1781095113462, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095113562 XXXX 1781095113562, Thread 12258: XXXX 1781095113562, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095113564 XXXX 1781095113564, Thread 12258: XXXX 1781095113564, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095113662 XXXX 1781095113662, Thread 12258: XXXX 1781095113662, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095113664 XXXX 1781095113664, Thread 12258: XXXX 1781095113664, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095113763 XXXX 1781095113763, Thread 12258: XXXX 1781095113763, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095113764 XXXX 1781095113764, Thread 12258: XXXX 1781095113764, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095113864 XXXX 1781095113864, Thread 12258: XXXX 1781095113864, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095113866 XXXX 1781095113866, Thread 12258: XXXX 1781095113866, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095113964 XXXX 1781095113964, Thread 12258: XXXX 1781095113964, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095113965 XXXX 1781095113965, Thread 12258: XXXX 1781095113965, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095114065 XXXX 1781095114065, Thread 12258: XXXX 1781095114065, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095114066 XXXX 1781095114066, Thread 12258: XXXX 1781095114066, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095114167 XXXX 1781095114167, Thread 12258: XXXX 1781095114167, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095114169 XXXX 1781095114169, Thread 12258: XXXX 1781095114169, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095114267 XXXX 1781095114267, Thread 12258: XXXX 1781095114267, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095114268 XXXX 1781095114268, Thread 12258: XXXX 1781095114268, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095114369 XXXX 1781095114369, Thread 12258: XXXX 1781095114369, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095114370 XXXX 1781095114370, Thread 12258: XXXX 1781095114370, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095114470 XXXX 1781095114470, Thread 12258: XXXX 1781095114470, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095114472 XXXX 1781095114472, Thread 12258: XXXX 1781095114472, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095114570 XXXX 1781095114570, Thread 12258: XXXX 1781095114570, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095114571 XXXX 1781095114571, Thread 12258: XXXX 1781095114571, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095114671 XXXX 1781095114671, Thread 12258: XXXX 1781095114671, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095114672 XXXX 1781095114672, Thread 12258: XXXX 1781095114672, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095114772 XXXX 1781095114772, Thread 12258: XXXX 1781095114772, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095114774 XXXX 1781095114774, Thread 12258: XXXX 1781095114774, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095114872 XXXX 1781095114872, Thread 12258: XXXX 1781095114872, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095114873 XXXX 1781095114873, Thread 12258: XXXX 1781095114873, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095114973 XXXX 1781095114973, Thread 12258: XXXX 1781095114973, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095114974 XXXX 1781095114974, Thread 12258: XXXX 1781095114974, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095115074 XXXX 1781095115074, Thread 12258: XXXX 1781095115074, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095115076 XXXX 1781095115076, Thread 12258: XXXX 1781095115076, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095115174 XXXX 1781095115174, Thread 12258: XXXX 1781095115174, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095115175 XXXX 1781095115175, Thread 12258: XXXX 1781095115175, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095115276 XXXX 1781095115276, Thread 12258: XXXX 1781095115276, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095115277 XXXX 1781095115277, Thread 12258: XXXX 1781095115277, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095115377 XXXX 1781095115377, Thread 12258: XXXX 1781095115377, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095115379 XXXX 1781095115379, Thread 12258: XXXX 1781095115379, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095115477 XXXX 1781095115477, Thread 12258: XXXX 1781095115477, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095115478 XXXX 1781095115478, Thread 12258: XXXX 1781095115478, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095115579 XXXX 1781095115579, Thread 12258: XXXX 1781095115579, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095115580 XXXX 1781095115580, Thread 12258: XXXX 1781095115580, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095115680 XXXX 1781095115680, Thread 12258: XXXX 1781095115680, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095115682 XXXX 1781095115682, Thread 12258: XXXX 1781095115682, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095115780 XXXX 1781095115780, Thread 12258: XXXX 1781095115780, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095115781 XXXX 1781095115781, Thread 12258: XXXX 1781095115781, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095115881 XXXX 1781095115881, Thread 12258: XXXX 1781095115881, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095115882 XXXX 1781095115882, Thread 12258: XXXX 1781095115882, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095115982 XXXX 1781095115982, Thread 12258: XXXX 1781095115982, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095115984 XXXX 1781095115984, Thread 12258: XXXX 1781095115984, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095116082 XXXX 1781095116082, Thread 12258: XXXX 1781095116082, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095116083 XXXX 1781095116083, Thread 12258: XXXX 1781095116083, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095116183 XXXX 1781095116183, Thread 12258: XXXX 1781095116183, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095116184 XXXX 1781095116184, Thread 12258: XXXX 1781095116184, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095116284 XXXX 1781095116284, Thread 12258: XXXX 1781095116284, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095116285 XXXX 1781095116285, Thread 12258: XXXX 1781095116285, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095116384 XXXX 1781095116384, Thread 12258: XXXX 1781095116384, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095116385 XXXX 1781095116385, Thread 12258: XXXX 1781095116385, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095116485 XXXX 1781095116485, Thread 12258: XXXX 1781095116485, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095116486 XXXX 1781095116486, Thread 12258: XXXX 1781095116486, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095116586 XXXX 1781095116586, Thread 12258: XXXX 1781095116586, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095116588 XXXX 1781095116588, Thread 12258: XXXX 1781095116588, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095116686 XXXX 1781095116686, Thread 12258: XXXX 1781095116686, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095116687 XXXX 1781095116687, Thread 12258: XXXX 1781095116687, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095116787 XXXX 1781095116787, Thread 12258: XXXX 1781095116787, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095116788 XXXX 1781095116788, Thread 12258: XXXX 1781095116788, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095116888 XXXX 1781095116888, Thread 12258: XXXX 1781095116888, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095116890 XXXX 1781095116890, Thread 12258: XXXX 1781095116890, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095116988 XXXX 1781095116988, Thread 12258: XXXX 1781095116988, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095116989 XXXX 1781095116989, Thread 12258: XXXX 1781095116989, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095117089 XXXX 1781095117089, Thread 12258: XXXX 1781095117089, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095117090 XXXX 1781095117090, Thread 12258: XXXX 1781095117090, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095117190 XXXX 1781095117190, Thread 12258: XXXX 1781095117190, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095117192 XXXX 1781095117192, Thread 12258: XXXX 1781095117192, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095117290 XXXX 1781095117290, Thread 12258: XXXX 1781095117290, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095117291 XXXX 1781095117291, Thread 12258: XXXX 1781095117291, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095117391 XXXX 1781095117391, Thread 12258: XXXX 1781095117391, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095117392 XXXX 1781095117392, Thread 12258: XXXX 1781095117392, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095117492 XXXX 1781095117492, Thread 12258: XXXX 1781095117492, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095117494 XXXX 1781095117494, Thread 12258: XXXX 1781095117494, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095117592 XXXX 1781095117592, Thread 12258: XXXX 1781095117592, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095117593 XXXX 1781095117593, Thread 12258: XXXX 1781095117593, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095117693 XXXX 1781095117693, Thread 12258: XXXX 1781095117693, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095117694 XXXX 1781095117694, Thread 12258: XXXX 1781095117694, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095117794 XXXX 1781095117794, Thread 12258: XXXX 1781095117794, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095117795 XXXX 1781095117795, Thread 12258: XXXX 1781095117795, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095117895 XXXX 1781095117895, Thread 12258: XXXX 1781095117895, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095117897 XXXX 1781095117897, Thread 12258: XXXX 1781095117897, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095117996 XXXX 1781095117996, Thread 12258: XXXX 1781095117996, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095117998 XXXX 1781095117998, Thread 12258: XXXX 1781095117998, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095118097 XXXX 1781095118097, Thread 12258: XXXX 1781095118097, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095118099 XXXX 1781095118099, Thread 12258: XXXX 1781095118099, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095118197 XXXX 1781095118197, Thread 12258: XXXX 1781095118197, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095118198 XXXX 1781095118198, Thread 12258: XXXX 1781095118198, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095118298 XXXX 1781095118298, Thread 12258: XXXX 1781095118298, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095118299 XXXX 1781095118299, Thread 12258: XXXX 1781095118299, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095118399 XXXX 1781095118399, Thread 12258: XXXX 1781095118399, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095118401 XXXX 1781095118401, Thread 12258: XXXX 1781095118401, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095118499 XXXX 1781095118499, Thread 12258: XXXX 1781095118499, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095118500 XXXX 1781095118500, Thread 12258: XXXX 1781095118500, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095118600 XXXX 1781095118600, Thread 12258: XXXX 1781095118600, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095118602 XXXX 1781095118602, Thread 12258: XXXX 1781095118602, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095118701 XXXX 1781095118701, Thread 12258: XXXX 1781095118701, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095118703 XXXX 1781095118703, Thread 12258: XXXX 1781095118703, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095118801 XXXX 1781095118801, Thread 12258: XXXX 1781095118801, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095118802 XXXX 1781095118802, Thread 12258: XXXX 1781095118802, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095118903 XXXX 1781095118903, Thread 12258: XXXX 1781095118903, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095118905 XXXX 1781095118905, Thread 12258: XXXX 1781095118905, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095119004 XXXX 1781095119004, Thread 12258: XXXX 1781095119004, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095119006 XXXX 1781095119006, Thread 12258: XXXX 1781095119006, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095119104 XXXX 1781095119104, Thread 12258: XXXX 1781095119104, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095119106 XXXX 1781095119106, Thread 12258: XXXX 1781095119106, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095119206 XXXX 1781095119206, Thread 12258: XXXX 1781095119206, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095119208 XXXX 1781095119208, Thread 12258: XXXX 1781095119208, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095119307 XXXX 1781095119307, Thread 12258: XXXX 1781095119307, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095119308 XXXX 1781095119308, Thread 12258: XXXX 1781095119308, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095119408 XXXX 1781095119408, Thread 12258: XXXX 1781095119408, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095119409 XXXX 1781095119409, Thread 12258: XXXX 1781095119409, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095119509 XXXX 1781095119509, Thread 12258: XXXX 1781095119509, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095119511 XXXX 1781095119511, Thread 12258: XXXX 1781095119511, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095119609 XXXX 1781095119609, Thread 12258: XXXX 1781095119609, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095119611 XXXX 1781095119611, Thread 12258: XXXX 1781095119611, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095119711 XXXX 1781095119711, Thread 12258: XXXX 1781095119711, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095119712 XXXX 1781095119712, Thread 12258: XXXX 1781095119712, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095119813 XXXX 1781095119813, Thread 12258: XXXX 1781095119813, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095119815 XXXX 1781095119815, Thread 12258: XXXX 1781095119815, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095119913 XXXX 1781095119913, Thread 12258: XXXX 1781095119913, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095119914 XXXX 1781095119914, Thread 12258: XXXX 1781095119914, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095120014 XXXX 1781095120014, Thread 12258: XXXX 1781095120014, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095120015 XXXX 1781095120015, Thread 12258: XXXX 1781095120015, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095120115 XXXX 1781095120115, Thread 12258: XXXX 1781095120115, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095120117 XXXX 1781095120117, Thread 12258: XXXX 1781095120117, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095120215 XXXX 1781095120215, Thread 12258: XXXX 1781095120215, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095120217 XXXX 1781095120217, Thread 12258: XXXX 1781095120217, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095120316 XXXX 1781095120316, Thread 12258: XXXX 1781095120316, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095120317 XXXX 1781095120317, Thread 12258: XXXX 1781095120317, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095120418 XXXX 1781095120418, Thread 12258: XXXX 1781095120418, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095120420 XXXX 1781095120420, Thread 12258: XXXX 1781095120420, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095120518 XXXX 1781095120518, Thread 12258: XXXX 1781095120518, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095120519 XXXX 1781095120519, Thread 12258: XXXX 1781095120519, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095120619 XXXX 1781095120619, Thread 12258: XXXX 1781095120619, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095120620 XXXX 1781095120620, Thread 12258: XXXX 1781095120620, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095120720 XXXX 1781095120720, Thread 12258: XXXX 1781095120720, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095120722 XXXX 1781095120722, Thread 12258: XXXX 1781095120722, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095120820 XXXX 1781095120820, Thread 12258: XXXX 1781095120820, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095120821 XXXX 1781095120821, Thread 12258: XXXX 1781095120821, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095120921 XXXX 1781095120921, Thread 12258: XXXX 1781095120921, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095120923 XXXX 1781095120923, Thread 12258: XXXX 1781095120923, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095121021 XXXX 1781095121021, Thread 12258: XXXX 1781095121021, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095121022 XXXX 1781095121022, Thread 12258: XXXX 1781095121022, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095121122 XXXX 1781095121122, Thread 12258: XXXX 1781095121122, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095121123 XXXX 1781095121123, Thread 12258: XXXX 1781095121123, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095121223 XXXX 1781095121223, Thread 12258: XXXX 1781095121223, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095121224 XXXX 1781095121224, Thread 12258: XXXX 1781095121224, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095121323 XXXX 1781095121323, Thread 12258: XXXX 1781095121323, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095121324 XXXX 1781095121324, Thread 12258: XXXX 1781095121324, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095121424 XXXX 1781095121424, Thread 12258: XXXX 1781095121424, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095121425 XXXX 1781095121425, Thread 12258: XXXX 1781095121425, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095121525 XXXX 1781095121525, Thread 12258: XXXX 1781095121525, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095121526 XXXX 1781095121526, Thread 12258: XXXX 1781095121526, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095121625 XXXX 1781095121625, Thread 12258: XXXX 1781095121625, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095121626 XXXX 1781095121626, Thread 12258: XXXX 1781095121626, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095121726 XXXX 1781095121726, Thread 12258: XXXX 1781095121726, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095121728 XXXX 1781095121728, Thread 12258: XXXX 1781095121728, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095121827 XXXX 1781095121827, Thread 12258: XXXX 1781095121827, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095121828 XXXX 1781095121828, Thread 12258: XXXX 1781095121828, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095121927 XXXX 1781095121927, Thread 12258: XXXX 1781095121927, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095121928 XXXX 1781095121928, Thread 12258: XXXX 1781095121928, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095122028 XXXX 1781095122028, Thread 12258: XXXX 1781095122028, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095122030 XXXX 1781095122029, Thread 12258: XXXX 1781095122029, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095122129 XXXX 1781095122129, Thread 12258: XXXX 1781095122129, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095122131 XXXX 1781095122131, Thread 12258: XXXX 1781095122131, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095122229 XXXX 1781095122229, Thread 12258: XXXX 1781095122229, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095122230 XXXX 1781095122230, Thread 12258: XXXX 1781095122230, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095122330 XXXX 1781095122330, Thread 12258: XXXX 1781095122330, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095122331 XXXX 1781095122331, Thread 12258: XXXX 1781095122331, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095122431 XXXX 1781095122431, Thread 12258: XXXX 1781095122431, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095122433 XXXX 1781095122433, Thread 12258: XXXX 1781095122433, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095122531 XXXX 1781095122531, Thread 12258: XXXX 1781095122531, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095122532 XXXX 1781095122532, Thread 12258: XXXX 1781095122532, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095122632 XXXX 1781095122632, Thread 12258: XXXX 1781095122632, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095122632 XXXX 1781095122632, Thread 12258: XXXX 1781095122632, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095122733 XXXX 1781095122733, Thread 12258: XXXX 1781095122733, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095122735 XXXX 1781095122735, Thread 12258: XXXX 1781095122735, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095122833 XXXX 1781095122833, Thread 12258: XXXX 1781095122833, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095122834 XXXX 1781095122834, Thread 12258: XXXX 1781095122834, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095122935 XXXX 1781095122935, Thread 12258: XXXX 1781095122935, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095122937 XXXX 1781095122937, Thread 12258: XXXX 1781095122937, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095123036 XXXX 1781095123036, Thread 12258: XXXX 1781095123036, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095123038 XXXX 1781095123038, Thread 12258: XXXX 1781095123038, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095123136 XXXX 1781095123136, Thread 12258: XXXX 1781095123136, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095123137 XXXX 1781095123137, Thread 12258: XXXX 1781095123137, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095123237 XXXX 1781095123237, Thread 12258: XXXX 1781095123237, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095123239 XXXX 1781095123239, Thread 12258: XXXX 1781095123239, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095123338 XXXX 1781095123338, Thread 12258: XXXX 1781095123338, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095123339 XXXX 1781095123339, Thread 12258: XXXX 1781095123339, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095123438 XXXX 1781095123438, Thread 12258: XXXX 1781095123438, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095123439 XXXX 1781095123439, Thread 12258: XXXX 1781095123439, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095123539 XXXX 1781095123539, Thread 12258: XXXX 1781095123539, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095123541 XXXX 1781095123541, Thread 12258: XXXX 1781095123541, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095123640 XXXX 1781095123640, Thread 12258: XXXX 1781095123640, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095123641 XXXX 1781095123641, Thread 12258: XXXX 1781095123641, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095123741 XXXX 1781095123741, Thread 12258: XXXX 1781095123741, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095123743 XXXX 1781095123743, Thread 12258: XXXX 1781095123743, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095123842 XXXX 1781095123842, Thread 12258: XXXX 1781095123842, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095123844 XXXX 1781095123844, Thread 12258: XXXX 1781095123844, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095123942 XXXX 1781095123942, Thread 12258: XXXX 1781095123942, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095123943 XXXX 1781095123943, Thread 12258: XXXX 1781095123943, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095124043 XXXX 1781095124043, Thread 12258: XXXX 1781095124043, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095124044 XXXX 1781095124044, Thread 12258: XXXX 1781095124044, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095124144 XXXX 1781095124144, Thread 12258: XXXX 1781095124144, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095124146 XXXX 1781095124146, Thread 12258: XXXX 1781095124146, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095124244 XXXX 1781095124244, Thread 12258: XXXX 1781095124244, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095124245 XXXX 1781095124245, Thread 12258: XXXX 1781095124245, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095124345 XXXX 1781095124345, Thread 12258: XXXX 1781095124345, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095124346 XXXX 1781095124346, Thread 12258: XXXX 1781095124346, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095124446 XXXX 1781095124446, Thread 12258: XXXX 1781095124446, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095124448 XXXX 1781095124448, Thread 12258: XXXX 1781095124448, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095124546 XXXX 1781095124546, Thread 12258: XXXX 1781095124546, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095124547 XXXX 1781095124547, Thread 12258: XXXX 1781095124547, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095124647 XXXX 1781095124647, Thread 12258: XXXX 1781095124647, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095124648 XXXX 1781095124648, Thread 12258: XXXX 1781095124648, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095124748 XXXX 1781095124748, Thread 12258: XXXX 1781095124748, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095124750 XXXX 1781095124750, Thread 12258: XXXX 1781095124750, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095124848 XXXX 1781095124848, Thread 12258: XXXX 1781095124848, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095124849 XXXX 1781095124849, Thread 12258: XXXX 1781095124849, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095124949 XXXX 1781095124949, Thread 12258: XXXX 1781095124949, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095124950 XXXX 1781095124950, Thread 12258: XXXX 1781095124950, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095125050 XXXX 1781095125050, Thread 12258: XXXX 1781095125050, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095125052 XXXX 1781095125052, Thread 12258: XXXX 1781095125052, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095125150 XXXX 1781095125150, Thread 12258: XXXX 1781095125150, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095125151 XXXX 1781095125151, Thread 12258: XXXX 1781095125151, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095125251 XXXX 1781095125251, Thread 12258: XXXX 1781095125251, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095125252 XXXX 1781095125252, Thread 12258: XXXX 1781095125252, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095125352 XXXX 1781095125352, Thread 12258: XXXX 1781095125352, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095125354 XXXX 1781095125354, Thread 12258: XXXX 1781095125354, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095125452 XXXX 1781095125452, Thread 12258: XXXX 1781095125452, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095125453 XXXX 1781095125453, Thread 12258: XXXX 1781095125453, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095125553 XXXX 1781095125553, Thread 12258: XXXX 1781095125553, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095125554 XXXX 1781095125554, Thread 12258: XXXX 1781095125554, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095125654 XXXX 1781095125654, Thread 12258: XXXX 1781095125654, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095125655 XXXX 1781095125655, Thread 12258: XXXX 1781095125655, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095125755 XXXX 1781095125755, Thread 12258: XXXX 1781095125755, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095125757 XXXX 1781095125757, Thread 12258: XXXX 1781095125757, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095125855 XXXX 1781095125855, Thread 12258: XXXX 1781095125855, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095125856 XXXX 1781095125856, Thread 12258: XXXX 1781095125856, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095125957 XXXX 1781095125957, Thread 12258: XXXX 1781095125957, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095125958 XXXX 1781095125958, Thread 12258: XXXX 1781095125958, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095126058 XXXX 1781095126058, Thread 12258: XXXX 1781095126058, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095126059 XXXX 1781095126059, Thread 12258: XXXX 1781095126059, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095126159 XXXX 1781095126159, Thread 12258: XXXX 1781095126159, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095126160 XXXX 1781095126160, Thread 12258: XXXX 1781095126160, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095126260 XXXX 1781095126260, Thread 12258: XXXX 1781095126260, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095126262 XXXX 1781095126262, Thread 12258: XXXX 1781095126262, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095126361 XXXX 1781095126361, Thread 12258: XXXX 1781095126361, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095126362 XXXX 1781095126362, Thread 12258: XXXX 1781095126362, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095126462 XXXX 1781095126462, Thread 12258: XXXX 1781095126462, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095126463 XXXX 1781095126463, Thread 12258: XXXX 1781095126463, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095126563 XXXX 1781095126563, Thread 12258: XXXX 1781095126563, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095126565 XXXX 1781095126565, Thread 12258: XXXX 1781095126565, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095126664 XXXX 1781095126664, Thread 12258: XXXX 1781095126664, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095126666 XXXX 1781095126666, Thread 12258: XXXX 1781095126666, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095126764 XXXX 1781095126764, Thread 12258: XXXX 1781095126764, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095126765 XXXX 1781095126765, Thread 12258: XXXX 1781095126765, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095126865 XXXX 1781095126865, Thread 12258: XXXX 1781095126865, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095126867 XXXX 1781095126867, Thread 12258: XXXX 1781095126867, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095126966 XXXX 1781095126966, Thread 12258: XXXX 1781095126966, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095126967 XXXX 1781095126967, Thread 12258: XXXX 1781095126967, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095127066 XXXX 1781095127066, Thread 12258: XXXX 1781095127066, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095127067 XXXX 1781095127067, Thread 12258: XXXX 1781095127067, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095127167 XXXX 1781095127167, Thread 12258: XXXX 1781095127167, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095127169 XXXX 1781095127169, Thread 12258: XXXX 1781095127169, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095127268 XXXX 1781095127268, Thread 12258: XXXX 1781095127268, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095127270 XXXX 1781095127270, Thread 12258: XXXX 1781095127270, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095127368 XXXX 1781095127368, Thread 12258: XXXX 1781095127368, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095127369 XXXX 1781095127369, Thread 12258: XXXX 1781095127369, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095127470 XXXX 1781095127470, Thread 12258: XXXX 1781095127470, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095127472 XXXX 1781095127472, Thread 12258: XXXX 1781095127472, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095127570 XXXX 1781095127570, Thread 12258: XXXX 1781095127570, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095127571 XXXX 1781095127571, Thread 12258: XXXX 1781095127571, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095127671 XXXX 1781095127671, Thread 12258: XXXX 1781095127671, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095127672 XXXX 1781095127672, Thread 12258: XXXX 1781095127672, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095127773 XXXX 1781095127773, Thread 12258: XXXX 1781095127773, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095127775 XXXX 1781095127775, Thread 12258: XXXX 1781095127775, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095127873 XXXX 1781095127873, Thread 12258: XXXX 1781095127873, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095127874 XXXX 1781095127874, Thread 12258: XXXX 1781095127874, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095127974 XXXX 1781095127974, Thread 12258: XXXX 1781095127974, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095127975 XXXX 1781095127975, Thread 12258: XXXX 1781095127975, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095128075 XXXX 1781095128075, Thread 12258: XXXX 1781095128075, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095128077 XXXX 1781095128077, Thread 12258: XXXX 1781095128077, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095128175 XXXX 1781095128175, Thread 12258: XXXX 1781095128175, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095128176 XXXX 1781095128176, Thread 12258: XXXX 1781095128176, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095128277 XXXX 1781095128277, Thread 12258: XXXX 1781095128277, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095128278 XXXX 1781095128278, Thread 12258: XXXX 1781095128278, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095128378 XXXX 1781095128378, Thread 12258: XXXX 1781095128378, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095128380 XXXX 1781095128380, Thread 12258: XXXX 1781095128380, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095128478 XXXX 1781095128478, Thread 12258: XXXX 1781095128478, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095128479 XXXX 1781095128479, Thread 12258: XXXX 1781095128479, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095128579 XXXX 1781095128579, Thread 12258: XXXX 1781095128579, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095128580 XXXX 1781095128580, Thread 12258: XXXX 1781095128580, Exiting Thread 12258: Commands::runScriptBasic  
+12258 1781095128680 XXXX 1781095128680, Thread 12258: XXXX 1781095128680, Entering Thread 12258: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+12258 1781095128682 XXXX 1781095128682, Thread 12258: XXXX 1781095128682, Exiting Thread 12258: Commands::runScriptBasic  
+
+12258 1781095128687 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_PIC32MX230F256D Pre:DebugReadTargetMemory
+12258 1781095128687 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_PIC32MX230F256D Payload
+12258 1781095128687 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_PIC32MX230F256D Emulation
+12258 1781095128687 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_PIC32MX230F256D ff308908
+12258 1781095128687 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_PIC32MX230F256D ff30890b
+12258 1781095128687 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_PIC32MX230F256D Length = 4
+12258 1781095128687 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_PIC32MX230F256D Payload End
+12258 1781095128687 XXXX 1781095128687, Thread 12258: XXXX 1781095128687, Entering Thread 12258: Commands::runScriptWithUpload, script name = ReadRAM  
+12258 1781095128687 XXXX 1781095128687, Thread 12258: XXXX 1781095128687, Entering Thread 12258: ToolCommUsb::readTransfer, sideData is 0x28 bytes long, transferDataLength is 0x4 bytes long  
+12258 1781095138307 XXXX 1781095138307, Thread 12258: fatal: rx is dead 
+14400 1781095138308 XXXX 1781095138308, Thread 14400: ToolCommUsb::read, com.Received returned -1 
+14400 1781095138308 XXXX 1781095138308, Thread 14400: ToolCommUsb::DataReader::run, fatal RI4ControllerException: {null} 
+12258 1781095138308 XXXX 1781095138308, Thread 12258: XXXX 1781095138308, Entering Thread 12258: ToolCommUsb::recoverFromProtocolError, type = SCRIPT_UPLOAD  
+12258 1781095138311 XXXX 1781095138311, Thread 12258: Send Abort Script Engine Command 
+12258 1781095138311 XXXX 1781095138311, Thread 12258: XXXX 1781095138311, Entering Thread 12258: ToolCommUsb::killScriptEngine  
+12258 1781095138313 XXXX 1781095138313, Thread 12258: XXXX 1781095138313, Exiting Thread 12258: ToolCommUsb::killScriptEngine  
+12258 1781095138313 XXXX 1781095138313, Thread 12258: Successfully Sent Abort Script EngineCommand 
+12258 1781095138313 XXXX 1781095138313, Thread 12258: Send flush data upload Command 
+12258 1781095138314 XXXX 1781095138314, Thread 12258: Successfully Sent flush data upload Command 
+12258 1781095138314 XXXX 1781095138314, Thread 12258: Exiting recoverFromProtocolError 
+12258 1781095138314 XXXX 1781095138314, Thread 12258: XXXX 1781095138314, Exiting Thread 12258: ToolCommUsb::recoverFromProtocolError,  
